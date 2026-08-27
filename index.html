@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Happy Birthday Sadhna 🎂</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: "Poppins", sans-serif;
+      overflow-x: hidden;
+      background: linear-gradient(135deg, #ffe0ec, #fff4c4, #dff7ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #4a244a;
+    }
+
+    /* Floating background hearts */
+    .heart {
+      position: fixed;
+      bottom: -50px;
+      font-size: 25px;
+      animation: floatUp 7s linear infinite;
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+      20% {
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      width: 92%;
+      max-width: 700px;
+      text-align: center;
+      padding: 35px 20px;
+      border-radius: 30px;
+      background: rgba(255,255,255,0.72);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 15px 50px rgba(120, 50, 100, 0.2);
+      animation: appear 1.2s ease;
+      position: relative;
+      z-index: 2;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.9);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .krishna {
+      font-size: 65px;
+      animation: bounce 2s infinite;
+      margin-bottom: 10px;
+    }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    .small-text {
+      font-size: 15px;
+      color: #8a5685;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: clamp(42px, 12vw, 75px);
+      color: #d63384;
+      text-shadow: 3px 3px 0 #ffd1e5;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 3px 3px 0 #ffd1e5;
+      }
+      to {
+        text-shadow: 0 0 20px #ff70aa, 3px 3px 0 #ffd1e5;
+      }
+    }
+
+    .birthday {
+      font-size: clamp(24px, 7vw, 42px);
+      margin: 10px 0 20px;
+      color: #7b2cbf;
+    }
+
+    .message {
+      font-size: 18px;
+      line-height: 1.7;
+      margin: 20px auto;
+      max-width: 580px;
+    }
+
+    .blessing {
+      margin-top: 25px;
+      padding: 18px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #fff0b8, #ffe3f0);
+      font-size: 17px;
+      line-height: 1.7;
+      box-shadow: 0 5px 20px rgba(200,100,120,0.15);
+    }
+
+    .cake {
+      font-size: 65px;
+      margin: 20px 0;
+      animation: cakeBounce 1.5s infinite;
+    }
+
+    @keyframes cakeBounce {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.15);
+      }
+    }
+
+    button {
+      border: none;
+      padding: 14px 28px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #ff4f9a, #9d4edd);
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 7px 20px rgba(157,78,221,0.3);
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+    .footer {
+      margin-top: 25px;
+      font-size: 14px;
+      color: #95658e;
+    }
+
+    /* Confetti */
+    .confetti {
+      position: fixed;
+      width: 10px;
+      height: 18px;
+      top: -30px;
+      z-index: 10;
+      animation: fall linear forwards;
+      pointer-events: none;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(-30px) rotate(0deg);
+      }
+      100% {
+        transform: translateY(110vh) rotate(720deg);
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 500px) {
+      .container {
+        padding: 28px 16px;
+        border-radius: 24px;
+      }
+
+      .krishna {
+        font-size: 52px;
+      }
+
+      .message {
+        font-size: 16px;
+      }
+
+      .blessing {
+        font-size: 15px;
+      }
+
+      button {
+        font-size: 15px;
+        padding: 13px 23px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating hearts -->
+  <div class="heart" style="left:10%; animation-delay:0s;">💗</div>
+  <div class="heart" style="left:25%; animation-delay:2s;">💖</div>
+  <div class="heart" style="left:45%; animation-delay:4s;">💕</div>
+  <div class="heart" style="left:70%; animation-delay:1s;">💗</div>
+  <div class="heart" style="left:88%; animation-delay:3s;">💝</div>
+
+  <div class="container">
+
+    <div class="krishna">🦚</div>
+
+    <div class="small-text">
+      Shri Krishna Ji ki kripa se ✨
+    </div>
+
+    <h1>Happy Birthday</h1>
+
+    <div class="birthday">
+      🎂 Sadhna 🎂
+    </div>
+
+    <div class="cake">🎂</div>
+
+    <p class="message">
+      Aaj ka din bahut hi special hai,
+      kyunki aaj <b>Sadhna</b> ka birthday hai! 🥳💗
+      <br><br>
+
+      Dil se wish hai ki tumhari life mein
+      hamesha happiness, success aur positivity rahe.
+      Tumhari har smile hamesha aise hi beautiful rahe
+      aur tumhare saare dreams one by one complete ho. ✨
+    </p>
+
+    <div class="blessing">
+      🦚 <b>Shri Krishna Ji ka aashirwad</b> 🦚
+      <br><br>
+
+      Krishna Ji tumhe hamesha apni kripa mein rakhein,
+      tumhari life ko khushiyon se bhar dein
+      aur har mushkil mein tumhara saath dein. 🙏💙
+      <br><br>
+
+      <b>Radhe Radhe 💙✨</b>
+    </div>
+
+    <br>
+
+    <button onclick="celebrate()">
+      🎉 Celebrate 🎉
+    </button>
+
+    <div class="footer">
+      Made with ❤️ specially for Sadhna
+    </div>
+
+  </div>
+
+  <script>
+
+    // Create confetti
+    function createConfetti() {
+
+      const shapes = ["🎉", "✨", "💖", "💕", "🌸", "⭐"];
+
+      for (let i = 0; i < 80; i++) {
+
+        const confetti = document.createElement("div");
+
+        confetti.className = "confetti";
+
+        confetti.innerHTML =
+          shapes[Math.floor(Math.random() * shapes.length)];
+
+        confetti.style.left =
+          Math.random() * 100 + "vw";
+
+        confetti.style.fontSize =
+          (12 + Math.random() * 18) + "px";
+
+        confetti.style.animationDuration =
+          (2 + Math.random() * 4) + "s";
+
+        confetti.style.animationDelay =
+          Math.random() * 1.5 + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => {
+          confetti.remove();
+        }, 6000);
+      }
+    }
+
+    // Start celebration automatically
+    window.onload = function() {
+      setTimeout(createConfetti, 700);
+    };
+
+    // Celebrate button
+    function celebrate() {
+      createConfetti();
+      createConfetti();
+
+      const button = document.querySelector("button");
+
+      button.innerHTML = "💖 Happy Birthday Sadhna! 💖";
+
+      setTimeout(() => {
+        button.innerHTML = "🎉 Celebrate 🎉";
+      }, 3000);
+    }
+
+  </script>
+
+</body>
+</html>
